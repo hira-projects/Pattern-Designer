@@ -1,22 +1,28 @@
 
+
 import React from 'react'
-import "./Navbar.css"
+import './Navbar.css'
 
 function Navbar() {
   return (
-    <header className='header'>
+    <header className="header">
 
       {/* Logo */}
-      <div className='logo'>
-        <div className='logo-icon'>P</div>
-        <h2>Pattern<span>Master</span></h2>
-      </div>
+      <a href="/" className="logo" aria-label="Pattern Master Home">
+        <div className="logo-icon" aria-hidden="true">P</div>
+        <span className="logo-text">
+          Pattern<span>Master</span>
+        </span>
+      </a>
 
-      {/* Only One Navigation Link */}
-      <nav className='nav-links'>
-       <a href="tel:+923241942681" className='active'>
+      {/* Navigation */}
+      <nav className="nav-links" aria-label="Main navigation">
+        <a
+          href="tel:+923241942681"
+          className="active"
+          aria-label="Call Pattern Master"
+        >
           Contact
-          
         </a>
       </nav>
 
@@ -24,4 +30,4 @@ function Navbar() {
   )
 }
 
-export default Navbar;
+export default Navbar
