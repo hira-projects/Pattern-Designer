@@ -75,7 +75,7 @@ function HomePage() {
   // SEO META TAGS
   useEffect(() => {
     const pageTitle =
-      'Computerized Jacket Pattern Designing | Danish'
+      ' Pattern Designer | Danish'
 
     const pageDescription =
       'Pattern Master offers computerized jacket pattern designing for men and women, including digital jacket patterns, 2D technical drawings, 3D jacket visualization, pattern grading and CAD pattern development.'
