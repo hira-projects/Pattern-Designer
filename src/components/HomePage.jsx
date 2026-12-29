@@ -1,4 +1,5 @@
-import React, { useEffect } from 'react'
+
+import React from 'react'
 import './HomePage.css'
 
 const designImage =
@@ -71,107 +72,6 @@ const designImages = [
 ]
 
 function HomePage() {
-
-  // SEO META TAGS
-  useEffect(() => {
-    const pageTitle =
-      ' Pattern Designer | Danish'
-
-    const pageDescription =
-      'Pattern Master offers computerized jacket pattern designing for men and women, including digital jacket patterns, 2D technical drawings, 3D jacket visualization, pattern grading and CAD pattern development.'
-
-    document.title = pageTitle
-
-    const setMeta = (attribute, key, content) => {
-      let element = document.head.querySelector(
-        `meta[${attribute}="${key}"]`
-      )
-
-      if (!element) {
-        element = document.createElement('meta')
-        element.setAttribute(attribute, key)
-        document.head.appendChild(element)
-      }
-
-      element.setAttribute('content', content)
-    }
-
-    // Basic SEO
-    setMeta('name', 'description', pageDescription)
-
-    setMeta(
-      'name',
-      'keywords',
-      'computerized jacket pattern designing, jacket pattern making, digital jacket patterns, 2D garment patterns, 3D jacket design, CAD pattern designing, mens jacket patterns, womens jacket patterns, pattern grading'
-    )
-
-    setMeta(
-      'name',
-      'robots',
-      'index, follow, max-image-preview:large'
-    )
-
-    setMeta('name', 'author', 'Pattern Master')
-
-    // Open Graph SEO
-    setMeta('property', 'og:type', 'website')
-    setMeta('property', 'og:title', pageTitle)
-    setMeta('property', 'og:description', pageDescription)
-    setMeta('property', 'og:site_name', 'Pattern Master')
-
-    // Twitter SEO
-    setMeta('name', 'twitter:card', 'summary_large_image')
-    setMeta('name', 'twitter:title', pageTitle)
-    setMeta('name', 'twitter:description', pageDescription)
-
-    // Canonical URL
-    const pageUrl =
-      `${window.location.origin}${window.location.pathname}`
-
-    let canonical = document.head.querySelector(
-      'link[rel="canonical"]'
-    )
-
-    if (!canonical) {
-      canonical = document.createElement('link')
-      canonical.setAttribute('rel', 'canonical')
-      document.head.appendChild(canonical)
-    }
-
-    canonical.setAttribute('href', pageUrl)
-
-    // STRUCTURED DATA
-    const structuredData = {
-      '@context': 'https://schema.org',
-      '@type': 'ProfessionalService',
-      name: 'Pattern Master',
-      description: pageDescription,
-      url: pageUrl,
-
-      serviceType: [
-        'Computerized jacket pattern designing',
-        'Digital garment pattern making',
-        '2D technical jacket drawings',
-        '3D jacket visualization',
-        'Computerized pattern grading',
-      ],
-    }
-
-    let schema = document.getElementById(
-      'pattern-master-schema'
-    )
-
-    if (!schema) {
-      schema = document.createElement('script')
-      schema.id = 'pattern-master-schema'
-      schema.type = 'application/ld+json'
-      document.head.appendChild(schema)
-    }
-
-    schema.textContent = JSON.stringify(structuredData)
-
-  }, [])
-
   return (
     <div className="home-page">
 
@@ -191,7 +91,7 @@ function HomePage() {
           </h1>
 
           <p>
-            Pattern Master specializes in computerized jacket
+            Pattern Designer | Danish specializes in computerized jacket
             pattern designing for men and women. We develop
             accurate digital jacket patterns, technical drawings
             and garment designs for leather, bomber, denim and
@@ -273,7 +173,7 @@ function HomePage() {
         <div className="about-content">
 
           <span className="section-tag">
-            ABOUT PATTERN MASTER
+            ABOUT PATTERN DESIGNER | DANISH
           </span>
 
           <h2>
@@ -281,7 +181,7 @@ function HomePage() {
           </h2>
 
           <p>
-            Pattern Master provides computerized jacket pattern
+            Pattern Designer | Danish provides computerized jacket pattern
             designing for men's and women's garments. Our work
             includes digital pattern pieces, technical jacket
             drawings, pattern grading and creative garment
@@ -646,7 +546,7 @@ function HomePage() {
       <footer className="home-footer">
 
         <h3>
-          Pattern<span>Master</span>
+          Pattern Designer <span>| Danish</span>
         </h3>
 
         <p>
@@ -681,7 +581,7 @@ function HomePage() {
         </div>
 
         <small>
-          © 2026 Pattern Master. All Rights Reserved.
+          © 2026 Pattern Designer | Danish. All Rights Reserved.
         </small>
 
       </footer>
@@ -691,3 +591,4 @@ function HomePage() {
 }
 
 export default HomePage
+
